@@ -185,36 +185,6 @@
 <!-- svelte-ignore element_invalid_self_closing_tag -->
 <!-- svelte-ignore a11y_consider_explicit_label -->
 <div class="min-h-screen bg-gradient-to-br from-blue-900 to-purple-900 text-white py-4 sm:py-8 flex items-center">
-  <div class="fixed top-2 left-2 sm:top-4 sm:left-4 z-50 flex gap-4 p-4">
-    <a href="https://github.com/shrishesha4" target="_blank" rel="noopener noreferrer" class="text-white hover:text-yellow-400 transition-colors">
-      <i class="fab fa-github text-2xl sm:text-3xl"></i>
-    </a>
-    <a href="https://linkedin.com/in/shrishesha" target="_blank" rel="noopener noreferrer" class="text-white hover:text-blue-400 transition-colors">
-      <i class="fab fa-linkedin text-2xl sm:text-3xl"></i>
-    </a>
-    <a href="https://twitter.com/shrishesha4" target="_blank" rel="noopener noreferrer" class="text-white hover:text-sky-400 transition-colors">
-      <i class="fab fa-twitter text-2xl sm:text-3xl"></i>
-    </a>
-    <a href="https://instagram.com/shrishesha4" target="_blank" rel="noopener noreferrer" class="text-white hover:text-sky-400 transition-colors">
-      <i class="fab fa-instagram text-2xl sm:text-3xl"></i>
-    </a>
-    <div class="ml-24 fixed top-3 right-0 scale-50 sm:scale-75 transform-origin-top-right">
-      <script 
-        type="text/javascript" 
-        src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" 
-        data-name="bmc-button" 
-        data-slug="shrishesha4" 
-        data-color="#FF5F5F" 
-        data-emoji="" 
-        data-font="Lato" 
-        data-text="Buy me a coffee" 
-        data-outline-color="#000000" 
-        data-font-color="#ffffff" 
-        data-coffee-color="#FFDD00"
-      ></script>
-    </div>
-
-  </div>
   
   <div class="container mx-auto px-2 sm:px-4 max-w-2xl">
     <h1 class="text-4xl sm:text-6xl font-bold text-center mb-4 sm:mb-8 text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-pink-500 {titleClass}">
